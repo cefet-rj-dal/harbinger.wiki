@@ -36,15 +36,13 @@ devtools::install_github("cefet-rj-dal/harbinger", force=TRUE, upgrade="never")
 
 Examples of Harbinger are organized according to general functions, anomalies, change points, motifs, and multivariate anomaly detection.
 
-General: https://nbviewer.org/github/cefet-rj-dal/harbinger/tree/master/general/
+General: https://github.com/cefet-rj-dal/harbinger/tree/master/general
 
-Anomalies: https://nbviewer.org/github/cefet-rj-dal/harbinger/tree/master/anomalies/
+Anomalies: https://github.com/cefet-rj-dal/harbinger/tree/master/anomalies
 
-Change points: https://nbviewer.org/github/cefet-rj-dal/harbinger/tree/master/change_point/
+Change points: https://github.com/cefet-rj-dal/harbinger/tree/master/change_point
 
-Motifs: https://nbviewer.org/github/cefet-rj-dal/harbinger/tree/master/motifs/
-
-Multivariate: https://nbviewer.org/github/cefet-rj-dal/harbinger/tree/master/multivariate/
+Motifs: https://github.com/cefet-rj-dal/harbinger/tree/master/motifs
 
 ## Bugs and new features request
 <https://github.com/cefet-rj-dal/harbinger/issues>
