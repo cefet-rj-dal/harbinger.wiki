@@ -34,15 +34,11 @@ devtools::install_github("cefet-rj-dal/harbinger", force=TRUE, upgrade="never")
 
 ## Examples
 
-Examples of Harbinger are organized according to general functions, anomalies, change points, motifs, and multivariate anomaly detection.
-
-General: https://github.com/cefet-rj-dal/harbinger/tree/master/general
-
-Anomalies: https://github.com/cefet-rj-dal/harbinger/tree/master/anomalies
-
-Change points: https://github.com/cefet-rj-dal/harbinger/tree/master/change_point
-
-Motifs: https://github.com/cefet-rj-dal/harbinger/tree/master/motifs
+- [General](https://github.com/cefet-rj-dal/harbinger/tree/master/examples/general)
+- [Anomalies](https://github.com/cefet-rj-dal/harbinger/tree/master/examples/anomalies)
+- [Change
+  points](https://github.com/cefet-rj-dal/harbinger/tree/master/examples/change_point)
+- [Motifs](https://github.com/cefet-rj-dal/harbinger/tree/master/examples/motifs)
 
 ## Bugs and new features request
 <https://github.com/cefet-rj-dal/harbinger/issues>
